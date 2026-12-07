@@ -9,7 +9,19 @@ module.exports = async function handler(req,res){
   res.setHeader('X-Content-Type-Options','nosniff');
   if(req.method!=='POST'){res.setHeader('Allow','POST');return res.status(405).json({ok:false,error:'method_not_allowed'});}
   if(Number(req.headers['content-length']||0)>16000)return res.status(413).json({ok:false,error:'too_large'});
-  const data=typeof req.body==='object'&&req.body!==null?req.body:{};
+  // The browser form sends same-origin JSON; reject cross-site browser submissions.
+  if(req.headers['sec-fetch-site']==='cross-site')return res.status(403).json({ok:false,error:'cross_site_request'});
+  const contentType=String(req.headers['content-type']||'').split(';')[0].trim().toLowerCase();
+  if(contentType!=='application/json')return res.status(415).json({ok:false,error:'unsupported_media_type'});
+  const data=req.body;
+  if(!data||typeof data!=='object'||Array.isArray(data))return res.status(400).json({ok:false,error:'invalid_body'});
+  // Also enforce the parsed body size when Content-Length is absent (e.g. chunked requests).
+  if(Buffer.byteLength(JSON.stringify(data),'utf8')>16000)return res.status(413).json({ok:false,error:'too_large'});
+  const textFields=['firstName','lastName','email','phone','arrival','departure','message','website'];
+  if(textFields.some(k=>data[k]!=null&&typeof data[k]!=='string')||
+     (data.guests!=null&&typeof data.guests!=='string'&&typeof data.guests!=='number')){
+    return res.status(400).json({ok:false,error:'invalid_fields'});
+  }
   if(clean(data.website,150))return res.status(200).json({ok:true});
   const firstName=clean(data.firstName,80),lastName=clean(data.lastName,80),email=clean(data.email,254),phone=clean(data.phone,80);
   const arrival=clean(data.arrival,20),departure=clean(data.departure,20),guests=clean(data.guests,4),message=clean(data.message,1800);
