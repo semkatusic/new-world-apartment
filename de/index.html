@@ -34,8 +34,7 @@
   "name": "New World Apartment Zagreb",
   "url": "https://www.newworldapartment.com/",
   "image": "https://www.newworldapartment.com/images/zagreb-bedroom2.jpg",
-  "inLanguage": "de",
-  "description": "Stylish apartment in Zagreb Donji Grad with Wi-Fi, air conditioning, kitchen, bathroom and private check-in.",
+  "description": "Stilvolles Apartment in Zagreb, Donji Grad, mit WLAN, Klimaanlage, Küche, Badezimmer und privatem Check-in.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Šubićeva ulica 6",
@@ -47,22 +46,22 @@
   "amenityFeature": [
     {
       "@type": "LocationFeatureSpecification",
-      "name": "Wi-Fi",
+      "name": "WLAN",
       "value": true
     },
     {
       "@type": "LocationFeatureSpecification",
-      "name": "Air conditioning",
+      "name": "Klimaanlage",
       "value": true
     },
     {
       "@type": "LocationFeatureSpecification",
-      "name": "Kitchen",
+      "name": "Küche",
       "value": true
     },
     {
       "@type": "LocationFeatureSpecification",
-      "name": "Private check-in",
+      "name": "Privater Check-in",
       "value": true
     },
     {
@@ -79,12 +78,18 @@
   "@id": "https://www.newworldapartment.com/#apartment",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://www.newworldapartment.com/de/"
+    "@id": "https://www.newworldapartment.com/de/",
+    "inLanguage": "de"
   },
   "numberOfRooms": 1,
   "checkinTime": "15:00",
   "checkoutTime": "10:00",
-  "availableLanguage": ["en", "de", "hr", "pt-BR"]
+  "availableLanguage": [
+    "en",
+    "de",
+    "hr",
+    "pt-BR"
+  ]
 }
   </script>
 
@@ -831,11 +836,11 @@
 <header class="nav">
     <div class="nav-inner">
       <a class="brand" href="#top">
-        <img src="/images/logo.png" alt="New World Apartment Zagreb logo">
+        <img src="/images/logo.png" alt="Logo von New World Apartment Zagreb">
         <span class="brand-stars">★★★</span>
       </a>
 
-      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+      <nav class="nav-links" id="primary-navigation" aria-label="Hauptnavigation">
         <a href="#apartment" data-i18n="navApartment">Apartment</a>
         <a href="#gallery" data-i18n="navGallery">Galerie</a>
         <a href="#amenities" data-i18n="navAmenities">Ausstattung</a>
@@ -845,7 +850,7 @@
       </nav>
 
       <div class="nav-right">
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">☰ Menu</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Navigation öffnen" aria-controls="primary-navigation" aria-expanded="false">☰ Menu</button>
         <div class="lang-switch">
           <button type="button" onclick="location.href='/'">EN</button>
           <button type="button" onclick="location.href='/de/'">DE</button>
@@ -860,7 +865,7 @@
 
   <main id="top">
     <section class="hero">
-      <img class="hero-bg" src="/images/zagreb-bedroom2.jpg" alt="Bedroom at New World Apartment Zagreb in Donji Grad">
+      <img class="hero-bg" src="/images/zagreb-bedroom2.jpg" alt="Schlafzimmer im New World Apartment Zagreb in Donji Grad">
       <div class="hero-content">
         <div class="hero-card">
           <h1 data-i18n="heroTitle">Willkommen im New World Apartment in Zagreb</h1>
@@ -889,7 +894,7 @@
     </section>
 
     <section id="gallery" class="split">
-      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-bedroom1.jpg" alt="Bedroom and TV corner at New World Apartment Zagreb">
+      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-bedroom1.jpg" alt="Schlafzimmer mit TV-Bereich im New World Apartment Zagreb">
       <div class="split-text">
         <div>
           <p class="eyebrow" data-i18n="tvEyebrow">Schlafzimmer &amp; TV-Ecke</p>
@@ -900,7 +905,7 @@
     </section>
 
     <section class="split reverse">
-      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-kitchen1.jpg" alt="Fully equipped kitchen at New World Apartment Zagreb">
+      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-kitchen1.jpg" alt="Voll ausgestattete Küche im New World Apartment Zagreb">
       <div class="split-text">
         <div>
           <p class="eyebrow" data-i18n="kitchenEyebrow">Küche</p>
@@ -911,7 +916,7 @@
     </section>
 
     <section class="split">
-      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-dining.jpg" alt="Dining area at New World Apartment Zagreb">
+      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-dining.jpg" alt="Essbereich im New World Apartment Zagreb">
       <div class="split-text">
         <div>
           <p class="eyebrow" data-i18n="diningEyebrow">Essbereich</p>
@@ -922,7 +927,7 @@
     </section>
 
     <section class="split reverse">
-      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-bathroom1.jpg" alt="Modern bathroom at New World Apartment Zagreb">
+      <img class="split-img" loading="lazy" decoding="async" src="/images/zagreb-bathroom1.jpg" alt="Modernes Badezimmer im New World Apartment Zagreb">
       <div class="split-text">
         <div>
           <p class="eyebrow" data-i18n="bathEyebrow">Badezimmer</p>
@@ -937,7 +942,7 @@
         <h2 data-i18n="amenitiesTitle">Alles für einen komfortablen Aufenthalt</h2>
         <div class="line"></div>
 
-        <div class="amenities-mobile" aria-label="Additional guest information"><ul>
+        <div class="amenities-mobile" aria-label="Weitere Informationen für Gäste"><ul>
           <li>Nichtraucher-Apartment</li>
           <li>Handtücher &amp; Bettwäsche inklusive</li>
           <li>Rechnung auf Anfrage</li>
@@ -1015,7 +1020,7 @@
     <section id="host" class="host">
       <div class="wrap host-grid">
         <div>
-          <img class="host-photo" loading="lazy" decoding="async" src="/images/host-sem.png" alt="Sem, host of New World Apartment Zagreb">
+          <img class="host-photo" loading="lazy" decoding="async" src="/images/host-sem.png" alt="Sem, Gastgeber von New World Apartment Zagreb">
         </div>
 
         <div>
@@ -1154,14 +1159,14 @@
         <a class="maps-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Šubićeva+ulica+6,+Zagreb" data-i18n="mapsButton">In Google Maps öffnen</a>
       </div>
 
-      <iframe class="map-frame" title="New World Apartment Zagreb Map" loading="lazy" src="https://www.google.com/maps?q=%C5%A0ubi%C4%87eva%20ulica%206%2C%20Zagreb&output=embed"></iframe>
+      <iframe class="map-frame" title="Karte von New World Apartment Zagreb" loading="lazy" src="https://www.google.com/maps?q=%C5%A0ubi%C4%87eva%20ulica%206%2C%20Zagreb&output=embed"></iframe>
     </section>
   </main>
 
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="/images/logo.png" alt="New World Apartment Zagreb logo">
+        <img src="/images/logo.png" alt="Logo von New World Apartment Zagreb">
         <span class="footer-stars">★★★</span>
       </div>
 
@@ -1568,12 +1573,12 @@
         const closeMenu = () => {
           nav.classList.remove('is-open');
           menuToggle.setAttribute('aria-expanded', 'false');
-          menuToggle.setAttribute('aria-label', 'Open navigation');
+          menuToggle.setAttribute('aria-label', 'Navigation öffnen');
         };
         menuToggle.addEventListener('click', () => {
           const isOpen = nav.classList.toggle('is-open');
           menuToggle.setAttribute('aria-expanded', String(isOpen));
-          menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+          menuToggle.setAttribute('aria-label', isOpen ? 'Navigation schließen' : 'Navigation öffnen');
         });
         nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
         document.addEventListener('keydown', event => {
